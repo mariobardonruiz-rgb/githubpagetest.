@@ -1,1 +1,272 @@
-<h1>mario github page<h1>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sin fronteras: avanzar sin límites, soñar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="cabecera">
+    <a href="#inicio" class="logo">
+        <img src="logo.jpeg" alt="Logo de Sin fronteras" class="logo-mini">
+        <span>Sin fronteras</span>
+    </a>
+    <nav>
+        <a href="#pasaporte">Pasaporte</a>
+        <a href="#proyecto">Proyecto</a>
+        <a href="#voces">Voces</a>
+        <a href="#retos">Retos</a>
+        <a href="#juegos">Juegos</a>
+        <a href="#culturas">Culturas</a>
+        <a href="#experiencias">Experiencias</a>
+        <a href="#unete">Únete</a>
+        <a href="#pasaporte" class="nav-sellos" aria-label="Mis sellos">🎫 <span id="contador-sellos">0</span>/5</a>
+    </nav>
+</header>
+
+<main>
+    <!-- 1. PORTADA -->
+    <section id="inicio" class="hero">
+        <div class="hero-texto">
+            <p class="bienvenida">¡Bienvenidos y bienvenidas!</p>
+            <h1>Sin fronteras para avanzar,<br>sin límites para soñar</h1>
+            <p>Un canal de YouTube hecho en el colegio, con niños y niñas que juegan para aprender a tratar bien a las personas migrantes y a conocer nuevas culturas. Abre tu pasaporte y empieza a reunir sellos.</p>
+            <a class="boton" href="#pasaporte">Abrir mi pasaporte</a>
+            <a class="boton boton-claro" href="#voces">Ver nuestras voces</a>
+        </div>
+        <div class="hero-logo">
+            <img src="logo.jpeg" alt="Logo: cuatro personas mirando el mundo con el lema Sin fronteras para avanzar, sin límites para soñar">
+        </div>
+    </section>
+
+    <!-- 2. MI PASAPORTE -->
+    <section id="pasaporte" class="seccion">
+        <h2>Mi pasaporte</h2>
+        <p class="intro">Completa las actividades con sello (¿Qué harías tú?, Juegos y Culturas) y tu pasaporte recibirá un sello automáticamente.</p>
+
+        <div class="pasaporte">
+            <div class="pagina pagina-izq">
+                <h3>Información personal</h3>
+                <p class="pas-titulo" id="pas-titulo">Pasaporte de viajero</p>
+                <span id="pas-avatar" class="pas-avatar" aria-hidden="true">🌎</span>
+
+                <label for="pas-apodo">Mi apodo</label>
+                <input id="pas-apodo" type="text" maxlength="20" placeholder="Ej: Viajera Luna">
+
+                <label for="pas-pais">País de origen (opcional)</label>
+                <input id="pas-pais" type="text" maxlength="30">
+
+                <p class="etiqueta">Elige tu dibujo</p>
+                <div class="avatares" id="avatares"></div>
+
+                <button id="pas-guardar" class="boton">Guardar mis datos</button>
+                <p id="pas-msg" class="mensaje" role="status" aria-live="polite"></p>
+                <p class="aviso">Usa solo un apodo. No escribas tu nombre completo ni datos privados.</p>
+            </div>
+
+            <div class="pagina pagina-der">
+                <h3>Mis sellos</h3>
+                <p id="pas-progreso" class="progreso"></p>
+                <div class="sellos" id="sellos"></div>
+                <button id="pas-borrar" class="boton boton-claro">Empezar de nuevo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. NUESTRO PROYECTO -->
+    <section id="proyecto" class="seccion seccion-color">
+        <h2>Nuestro proyecto</h2>
+        <h3 class="subtitulo">La migración: entre el desarraigo, la integración y la transformación cultural</h3>
+
+        <div class="idea-central">
+            <h3>Idea central</h3>
+            <p>La migración transforma la vida de las personas y de las comunidades receptoras, generando nuevas formas de convivencia e intercambio cultural.</p>
+        </div>
+
+        <h3 class="lineas-titulo">Líneas de indagación</h3>
+        <div class="lineas">
+            <article class="linea">
+                <span class="linea-num">1</span>
+                <p>Los desafíos personales y sociales de los procesos migratorios.</p>
+            </article>
+            <article class="linea">
+                <span class="linea-num">2</span>
+                <p>La convivencia y los procesos de adaptación entre migrantes y comunidades receptoras.</p>
+            </article>
+            <article class="linea">
+                <span class="linea-num">3</span>
+                <p>El intercambio cultural y las transformaciones en las comunidades.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 4. NUESTRAS VOCES (sin sello) -->
+    <section id="voces" class="seccion">
+        <h2>Nuestras voces</h2>
+        <p class="intro">Entrevistas, testimonios, podcast y videos de quienes cuentan su historia.</p>
+
+        <h3 class="sub-juego">Entrevistas</h3>
+        <div class="videos">
+            <article class="video">
+                <div class="marco">
+                    <!-- Reemplaza VIDEO_ID_ENTREVISTA por el código de tu video -->
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_ENTREVISTA" title="Entrevista" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <h4>Conversamos con una familia migrante</h4>
+                <p>Cómo fue llegar, qué extrañan y qué han aprendido.</p>
+            </article>
+        </div>
+
+        <h3 class="sub-juego">Testimonios</h3>
+        <div class="lineas">
+            <blockquote class="testimonio">
+                <p>«Lo que más me ayudó fue que un compañero me preguntó si quería jugar.»</p>
+                <cite>Ejemplo: reemplázalo por un testimonio real</cite>
+            </blockquote>
+            <blockquote class="testimonio">
+                <p>«Aprendí a bailar un ritmo nuevo gracias a una amiga que llegó de otro país.»</p>
+                <cite>Ejemplo: reemplázalo por un testimonio real</cite>
+            </blockquote>
+        </div>
+
+        <h3 class="sub-juego">Podcast</h3>
+        <div class="podcast">
+            <p>Escucha nuestro podcast. Guarda el audio en la carpeta con el nombre <strong>podcast.mp3</strong>.</p>
+            <audio controls src="podcast.mp3">Tu navegador no puede reproducir audio.</audio>
+        </div>
+
+        <h3 class="sub-juego">Videos de YouTube</h3>
+        <div class="videos">
+            <article class="video">
+                <div class="marco">
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" title="Video 1" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <h4>Juego de las banderas</h4>
+            </article>
+            <article class="video">
+                <div class="marco">
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" title="Video 2" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <h4>Mi compañero nuevo</h4>
+            </article>
+            <article class="video">
+                <div class="marco">
+                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" title="Video 3" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <h4>Comidas del mundo</h4>
+            </article>
+        </div>
+    </section>
+
+    <!-- 5. ¿QUÉ HARÍAS TÚ? (con sello) -->
+    <section id="retos" class="seccion seccion-color">
+        <h2>¿Qué harías tú?</h2>
+        <p class="intro">Retos para ponerte en el lugar del otro. Al terminar ganas el sello 💗 Corazón amable.</p>
+        <div class="juego" id="quiz-retos"></div>
+    </section>
+
+    <!-- 6. JUEGOS PARA APRENDER JUNTOS (con sello) -->
+    <section id="juegos" class="seccion">
+        <h2>Juegos para aprender juntos</h2>
+        <p class="intro">Dos juegos interactivos, cada uno con su sello.</p>
+
+        <h3 class="sub-juego">Memoria de saludos 🧩</h3>
+        <p>Encuentra las parejas: cada país con su saludo.</p>
+        <div class="memoria" id="memoria"></div>
+        <p id="memoria-msg" class="mensaje" role="status" aria-live="polite"></p>
+        <button id="memoria-reiniciar" class="boton boton-claro">Reiniciar</button>
+
+        <h3 class="sub-juego">Verdadero o falso ✅</h3>
+        <p>Descubre qué es cierto y qué es un mito sobre la migración.</p>
+        <div class="juego" id="quiz-vof"></div>
+    </section>
+
+    <!-- 7. EXPLORA CULTURAS Y APRENDE IDIOMAS (con sello) -->
+    <section id="culturas" class="seccion seccion-color">
+        <h2>Explora culturas y aprende idiomas</h2>
+        <p class="intro">Toca un país en el mapa para ver su saludo, una tradición y una mini lección. Visita los 7 y gana el sello 🧭 Viajero. Luego haz el quiz y gana el sello 🗣️ Políglota.</p>
+
+        <div class="mapa">
+            <svg viewBox="0 0 800 400" role="img" aria-label="Mapa dibujado del mundo con siete países para explorar">
+                <rect width="800" height="400" class="agua"/>
+                <path class="tierra" d="M60 62 L200 48 L285 88 L272 140 L255 172 L228 188 L205 162 L130 132 L88 100 Z"/>
+                <path class="tierra" d="M225 180 L255 178 L300 198 L312 240 L282 300 L256 352 L240 300 L224 240 Z"/>
+                <path class="tierra" d="M360 128 L440 122 L472 170 L452 240 L422 302 L396 290 L386 222 L356 182 Z"/>
+                <path class="tierra" d="M398 72 L470 58 L482 100 L442 116 L402 110 Z"/>
+                <path class="tierra" d="M484 52 L702 44 L742 100 L702 142 L640 172 L582 152 L522 132 L484 112 Z"/>
+                <g id="pines"></g>
+            </svg>
+        </div>
+
+        <p class="progreso" id="mapa-progreso"></p>
+        <div class="paises" id="paises"></div>
+        <div class="ficha" id="ficha" role="status" aria-live="polite">
+            <p>Elige un país para empezar.</p>
+        </div>
+
+        <h3 class="sub-juego">Quiz de idiomas 🗣️</h3>
+        <div class="juego" id="quiz-idiomas"></div>
+    </section>
+
+    <!-- 8. COMPARTE TU EXPERIENCIA (sin sello) -->
+    <section id="experiencias" class="seccion">
+        <h2>Comparte tu experiencia</h2>
+        <p class="intro">¿Migraste, migró tu familia o conoces a alguien que sí? Cuéntanos lo que viviste o lo que piensas. Leemos cada mensaje y respondemos aquí.</p>
+
+        <!-- Reemplaza TU_CODIGO por el código que te da Formspree (formspree.io) -->
+        <form class="formulario" action="https://formspree.io/f/TU_CODIGO" method="POST" data-enviar data-ok="¡Gracias por compartir! Revisaremos tu mensaje y te responderemos aquí.">
+            <input type="hidden" name="tipo" value="Experiencia">
+
+            <label for="exp-nombre">Tu nombre o apodo</label>
+            <input id="exp-nombre" name="nombre" type="text" required maxlength="40">
+
+            <label for="exp-pais">País de origen (opcional)</label>
+            <input id="exp-pais" name="pais" type="text" maxlength="40">
+
+            <label for="exp-mensaje">Tu opinión, experiencia o reflexión</label>
+            <textarea id="exp-mensaje" name="mensaje" rows="5" required maxlength="1000"></textarea>
+
+            <p class="aviso">Por tu seguridad, no escribas apellidos, direcciones ni teléfonos. Tu mensaje se revisa antes de publicarse.</p>
+            <button type="submit" class="boton">Enviar mi experiencia</button>
+            <p class="mensaje" role="status" aria-live="polite"></p>
+        </form>
+
+        <h3 class="muro-titulo">Muro de experiencias</h3>
+        <div id="muro" class="muro"></div>
+    </section>
+
+    <!-- 9. ÚNETE A NUESTRO CANAL -->
+    <section id="unete" class="seccion seccion-color">
+        <h2>Únete a nuestro canal</h2>
+        <p class="intro">Suscríbete para ver cada nueva actividad y cuéntanos qué video quieres que grabemos.</p>
+        <a class="boton" href="https://youtube.com/@unmundosinfronteras-g5d" target="_blank" rel="noopener">Ir a nuestro canal de YouTube</a>
+
+        <form class="formulario formulario-chico" action="https://formspree.io/f/TU_CODIGO" method="POST" data-enviar data-ok="¡Gracias! Tomaremos en cuenta tu sugerencia.">
+            <input type="hidden" name="tipo" value="Sugerencia de video">
+
+            <label for="sug-nombre">Tu apodo (opcional)</label>
+            <input id="sug-nombre" name="nombre" type="text" maxlength="40">
+
+            <label for="sug-texto">Sugerencia de video o de juego</label>
+            <textarea id="sug-texto" name="mensaje" rows="3" required maxlength="500" placeholder="Me gustaría ver un video sobre..."></textarea>
+
+            <button type="submit" class="boton boton-claro">Enviar sugerencia</button>
+            <p class="mensaje" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+
+<div id="aviso-sello" class="aviso-sello" role="status" aria-live="polite" hidden></div>
+
+<footer class="pie">
+    <p>Sin fronteras · Proyecto escolar para aprender juntos</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
